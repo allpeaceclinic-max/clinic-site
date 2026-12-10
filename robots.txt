@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clinic.youngdoctor.kr/sitemap.xml
